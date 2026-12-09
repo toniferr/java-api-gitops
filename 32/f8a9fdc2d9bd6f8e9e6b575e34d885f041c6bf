@@ -1,0 +1,14 @@
+k8s/deployment.yaml
+  h_14eccf4afd4a5a 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "32f8a9fdc2d9bd6f8e9e6b575e34d885f041c6bf",
+  "prompts": {},
+  "humans": {
+    "h_14eccf4afd4a5a": {
+      "author": "Toni Ferreiro <ferreirocouto@gmail.com>"
+    }
+  }
+}
